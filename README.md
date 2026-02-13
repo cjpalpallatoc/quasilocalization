@@ -1,0 +1,2 @@
+This repository contains the accompanying code for reproducing the figures in the paper "Quasilocalization under coupled mutation-selection dynamics." It includes the `quasispecies` package in `src/` that generates the growth matrix and computes all main quantities. The directory `scripts/` contains the code for generating the main (`simulations/`) and supplementary (`supp_simulations/`) simulation results as well as the figures (`figures/`).
+
